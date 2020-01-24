@@ -1,15 +1,19 @@
-# Welcome to engineering exploration
-## hello everyone
-### good evening
-#### bye
+# Engineering Exploration* * 
+## BALL LAUNCHER
+### Team 2
 
-[KLE tech](https://www.kletech.ac.in/)
+***
 
-![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
+1. What kind of information sources are to be searched?
+* 
 
-|sl.No|Name|
-|------|---|
-|1|muskan|
-|2|harshita|
-|3|niranjan|
-|4|naveen|
+2. What are the existing solutions to the problem?
+* cotton ball launcher
+* ping pong ball launcher
+* Tennis ball launcher
+* automatic ball launcher
+
+3. Have you gone through any DIY projects?
+
+[DIY PROJECT](https://www.youtube.com/watch?v=87dd0elBw_E)
+
