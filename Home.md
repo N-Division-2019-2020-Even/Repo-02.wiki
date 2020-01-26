@@ -1,17 +1,40 @@
-# Engineering Exploration* * 
+# **Gathering Pertinent Information**
 ## BALL LAUNCHER
 ### Team 2
 
 ***
 
+**NEED STATEMENT**
+
+Decathlon Hubli is introducing a new gaming arena for novice players. It needs automatic ball launching machines for various ball-games.
+
+**INTRODUCTION**
+
+A tennis ball throwing machine for use in the practice of tennis having the capability of controllably delivering tennis balls to a player's forehand and backhand at various speeds and with various spins simulating conditions commonly encountered in game play. The machine has a pair of wheels which are independently and controllably driven so as to throw a tennis ball delivered therebetween by an automatic ball feed mechanism at a speed and with a spin determined by the speed of each of the wheels. Various features include an oscillating system to alternate pitches between the forehand and backhand in a controllable manner, an elevation adjustment mechanism for controllably varying the height of the delivery or providing a random variation in such height, and independent ball speed and ball spin controls. Remote controls for the machine may be provided.
+
+
 1. What kind of information sources are to be searched?
-* 
+* You tube
+* Google
 
 2. What are the existing solutions to the problem?
-* cotton ball launcher
-* ping pong ball launcher
-* Tennis ball launcher
-* automatic ball launcher
+
+TENNIS BALL LAUNCHER
+
+![](https://cdn.ertheo.com/blog/wp-content/uploads/2017/10/tennis-ball-machine-1-640x445.jpg)
+
+PING PONG BALL LAUNCHER
+
+![](https://i.ytimg.com/vi/pIEjwMhnAGo/maxresdefault.jpg)
+
+ SQUASH BALL LAUNCHER
+
+![](https://mir-s3-cdn-cf.behance.net/projects/404/9028635.547a5ea3a2fb8.jpg)
+
+COTTON BALL LAUNCHER
+
+![](https://i.ytimg.com/vi/ZWJfIdZOpP4/hqdefault.jpg)
+
 
 3. Have you gone through any DIY projects?
 
