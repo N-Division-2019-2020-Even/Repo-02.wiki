@@ -38,9 +38,26 @@ COTTON BALL LAUNCHER
 
 3. Have you gone through any DIY projects?
 
-[DIY PROJECT](https://www.youtube.com/watch?v=87dd0elBw_E)
+[DIY PING PONG BALL LAUNCHER](https://www.youtube.com/watch?v=87dd0elBw_E)
+
+![](https://i.pinimg.com/originals/f1/cb/cc/f1cbcc5bb639168b5eb70a34f0e08c58.jpg)
+
+
+[DIY TENNIS BALL LAUNCHER](https://youtu.be/8s3t4HJSf2E)
+
+
+![](https://cdn.instructables.com/FAY/JTD5/HWAAY051/FAYJTD5HWAAY051.LARGE.jpg?auto=webp&frame=1&width=394&height=1024&fit=bounds)
 
 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+
+|Sl.NO|Components/parts used|Mechanism/Principle identified|
+|--------|---------|------|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
 
 * **BALL LAUNCHER** -
 
