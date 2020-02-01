@@ -22,7 +22,7 @@ A tennis ball throwing machine for use in the practice of tennis having the capa
 
 
 
-1. What kind of information sources are to be searched?
+### 1. What kind of information sources are to be searched?
 * You tube
 * Google
 
@@ -30,7 +30,7 @@ A tennis ball throwing machine for use in the practice of tennis having the capa
 ***
 
 
-2. What are the existing solutions to the problem?
+### 2. What are the existing solutions to the problem?
 
 TENNIS BALL LAUNCHER
 
@@ -53,7 +53,7 @@ COTTON BALL LAUNCHER
 
 
 
-3. Have you gone through any DIY projects?
+### 3. Have you gone through any DIY projects?
 
 [DIY PING PONG BALL LAUNCHER](https://www.youtube.com/watch?v=87dd0elBw_E)
 
@@ -69,7 +69,7 @@ COTTON BALL LAUNCHER
 ***
 
 
-4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+### 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 |Sl.NO|Components/parts used|Mechanism/Principle identified|
 |--------|---------|------|
@@ -83,7 +83,95 @@ COTTON BALL LAUNCHER
 ***
 
 
-5.	Make sure that the information you collect are recent enough.
+### 5.	Make sure that the information you collect are recent enough.
+Yes the information is collected from the recently updated sources.
+
+
+
+***
+
+### 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+Ping pong balls launcher designed to be controlled by an arduino.
+It uses a servo to dispense the balls and two motors with wheels to give speed and shoot them.
+All the pieces can be printed using an 3D printed and the base can be done using a CNC or a laser cutter.
+
+
+Materials required :
+
+Main Body
+
+Servo Support
+
+Two wheels
+
+Two motor supports
+
+PVC Base
+
+Servo
+
+Two motors
+
+Two o-rings 
+
+Bolts
+
+Arduino and motor controller
+
+Ping Pong Balls!
+
+
+***
+
+### 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+**Local market places :**
+
+**Online market places:**
+
+1.(https://www.amazon.in/Hyper-4-ball-Tennis-Ball-Launcher/dp/B001LRJ5RU)
+
+2.(https://goifetch.com/)
+
+3.(https://www.wardsci.com/store/product/8865777/teachergeek-advanced-ping-pong-ball-launcher)
+
+4.(https://www.petcarerx.com/chuckit-pocket-tennis-ball-launcher/16625#23789)
+
+5.(https://www.amazon.com/Franklin-Pet-Supply-Automatic-Launcher/dp/B07PBCYKHB/ref=sr_1_4?brr=1&qid=1580572209&rd=1&s=pet-supplies&sr=1-4)
+
+6.(http://www.freepatentsonline.com/y2019/0176008.html)
+
+***
+
+### 8. Calculate cost estimation.
+|SL.NO|PARTS|COST|
+|1|Arduino & USB|920|
+|2|Stepper motor|235|
+|3|DC Motor|220|
+|4|OTHERS||
+
+**Refrence:**
+	
+[1](https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx)
+
+[2](https://forum.arduino.cc/index.php?topic=373715.0)
+
+
+[3](https://electronics.howstuffworks.com/gadgets/other-gadgets/tennis-ball-launcher-pictures.htm)
+
+[4](http://docplayer.net/53792273-Skillcourt-autonomous-soccer-ball-launcher.html)
+
+[5](https://www.labmate-online.com/news/news-and-views/5/breaking-news/how-does-a-tennis-ball-launcher-machine-work-nbsp/35292)
+
+[6](https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/)
+
+[7](https://www.nasa.gov/sites/default/files/atoms/files/ball_launcher_5-12.pdf)
+
+[8](https://intl.petsafe.net/media/manuals/400-2045_EN.pdf)
+
+
+
+
 
 
 
