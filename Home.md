@@ -145,6 +145,14 @@ Ping Pong Balls!
 
 ### 8. Calculate cost estimation.
 
+| SL.NO | PARTS | COST |
+| 1 | Arduino & USB | 920 |
+| 2 | Stepper motor | 235 |
+| 3 | DC Motor | 220 |
+| 4 | OTHERS | 1000 |
+|   | TOTAL | 2375 |
+
+
 
 **Refrence:**
 	
