@@ -127,6 +127,14 @@ Ping Pong Balls!
 
 **Local market places :**
 
+1. Decathlon Hubli
+
+2. Urban Oasis Mall - Game Zone
+
+3. R.N.Shetty Dharwad
+
+4. Kiran sports Dharwad
+
 **Online market places:**
 
 1.(https://www.amazon.in/Hyper-4-ball-Tennis-Ball-Launcher/dp/B001LRJ5RU)
@@ -146,6 +154,7 @@ Ping Pong Balls!
 ### 8. Calculate cost estimation.
 
 | SL.NO | PARTS | COST |
+|-------|-------|------|
 | 1 | Arduino & USB | 920 |
 | 2 | Stepper motor | 235 |
 | 3 | DC Motor | 220 |
