@@ -1,8 +1,9 @@
-# **Gathering Pertinent Information**
-## BALL LAUNCHER 
-### Team 2
+# BALL LAUNCHER 
+## Team 2
 
 ***
+
+
 
 
 ## **NEED STATEMENT**
