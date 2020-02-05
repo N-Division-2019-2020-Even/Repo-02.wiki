@@ -77,8 +77,7 @@ COTTON BALL LAUNCHER
 |1|Arduino|Arduino is an open source microcontroller which can be programmed|
 |2|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|
 |3|DC motor|Electrical machine which converts electrical energy into mechanical energy Chassis|
-|4|||
-|5|||
+
 
 
 ***
