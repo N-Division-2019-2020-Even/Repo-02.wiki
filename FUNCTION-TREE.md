@@ -11,9 +11,9 @@
 |3|Insert one ball at a time inside the machine|Open|Flap - up / down|Flap - right / left|Door|
 |4|Firing angle|Manual|Arduino-motor|Spring mechanism|Fixed|
 |5|Set the direction|Manual|Ball bearings|Motor|Wheel|
-|6|Indication ON|Red|Green|White|
-|7|No balls present|Red|Green|White|
-|8|Indication OFF|Red|Green|White|
+|6|Indication ON|Red|Green|White|Buzzer|
+|7|No balls present|Red|Green|White|Buzzer|
+|8|Indication OFF|Red|Green|White|Buzzer|
 |9|Provide kinetic energy to the ball|Air cylinder|Compression spring|Tension|Torsion spring|
 |10|Ball launch speed|Fixed|Arduino controlled|Pressure controlled|||
 |11|Ball holder|Plastic|Wood|POP|Cardboard|Glass|
