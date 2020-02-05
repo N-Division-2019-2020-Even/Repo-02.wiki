@@ -91,7 +91,7 @@ Yes the information is collected from the recently updated sources.
 ***
 
 ### 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-Ping pong balls launcher designed to be controlled by an arduino.
+Balls launcher designed to be controlled by an arduino.
 It uses a servo to dispense the balls and two motors with wheels to give speed and shoot them.
 All the pieces can be printed using an 3D printed and the base can be done using a CNC or a laser cutter.
 
@@ -118,7 +118,7 @@ Bolts
 
 Arduino and motor controller
 
-Ping Pong Balls!
+Balls
 
 
 ***
