@@ -165,7 +165,7 @@ Balls
 
 **Refrence:**
 	
-[1](https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx)
+[1] https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx 
 
 [2](https://forum.arduino.cc/index.php?topic=373715.0)
 
