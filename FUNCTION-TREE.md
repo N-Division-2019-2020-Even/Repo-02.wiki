@@ -16,8 +16,8 @@
 |8|Indication OFF|Red|Green|White|Buzzer|
 |9|Provide kinetic energy to the ball|Air cylinder|Compression spring|Tension|Torsion spring|
 |10|Ball launch speed|Fixed|Arduino controlled|Pressure controlled|||
-|11|Ball holder|Plastic|Wood|POP|Cardboard|Glass|
-|12|Main body|Plastic|Wood|POP|Cardboard|Glass|
-|13|Launching cap|Plastic|Wood|POP|Cardboard|Glass|
+|11|Ball holder|foam sheet|Wood|Acrylic sheet|Cardboard|Glass|
+|12|Main body|foam sheet|Wood|Acrylic sheet|Cardboard|Glass|
+|13|Launching cap|foam sheet|Wood|Acrylic sheet|Cardboard|Glass|
 |14|Interface with ground|Wheels|Tripod|4-legs|Base|
 |15|Energy to control|Battery|Solar|Electricity||
