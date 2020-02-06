@@ -37,10 +37,6 @@ TENNIS BALL LAUNCHER
 
 ![](https://cdn.ertheo.com/blog/wp-content/uploads/2017/10/tennis-ball-machine-1-640x445.jpg)
 
-PING PONG BALL LAUNCHER
-
-![](https://i.ytimg.com/vi/pIEjwMhnAGo/maxresdefault.jpg)
-
  SQUASH BALL LAUNCHER
 
 ![](https://mir-s3-cdn-cf.behance.net/projects/404/9028635.547a5ea3a2fb8.jpg)
@@ -48,6 +44,10 @@ PING PONG BALL LAUNCHER
 COTTON BALL LAUNCHER
 
 ![](https://i.ytimg.com/vi/ZWJfIdZOpP4/hqdefault.jpg)
+
+PING PONG BALL LAUNCHER
+
+![](https://i.ytimg.com/vi/pIEjwMhnAGo/maxresdefault.jpg)
 
 
 ***
@@ -165,22 +165,21 @@ Balls
 
 **Refrence:**
 	
-[1] https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx 
+1. https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx 
 
-[2](https://forum.arduino.cc/index.php?topic=373715.0)
+2. https://forum.arduino.cc/index.php?topic=373715.0
 
+3. https://electronics.howstuffworks.com/gadgets/other-gadgets/tennis-ball-launcher-pictures.htm
 
-[3](https://electronics.howstuffworks.com/gadgets/other-gadgets/tennis-ball-launcher-pictures.htm)
+4. http://docplayer.net/53792273-Skillcourt-autonomous-soccer-ball-launcher.html
 
-[4](http://docplayer.net/53792273-Skillcourt-autonomous-soccer-ball-launcher.html)
+5. https://www.labmate-online.com/news/news-and-views/5/breaking-news/how-does-a-tennis-ball-launcher-machine-work-nbsp/35292
 
-[5](https://www.labmate-online.com/news/news-and-views/5/breaking-news/how-does-a-tennis-ball-launcher-machine-work-nbsp/35292)
+6. https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 
-[6](https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/)
+7. https://www.nasa.gov/sites/default/files/atoms/files/ball_launcher_5-12.pdf
 
-[7](https://www.nasa.gov/sites/default/files/atoms/files/ball_launcher_5-12.pdf)
-
-[8](https://intl.petsafe.net/media/manuals/400-2045_EN.pdf)
+8. https://intl.petsafe.net/media/manuals/400-2045_EN.pdf
 
 
 
