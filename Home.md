@@ -1,9 +1,12 @@
 # MIREN BALL LAUNCHER
 ## TEAM 2
 
-### Muskan Havaldar  1407
-### Niranjan Bhuti   14
-### Naveen
-### Harshita
+|NAME|ROLL.NO|
+|-----|----|
+|Muskan Havaldar|  1407|
+|Harshita        | 1429|
+|Niranjan Bhuti   |1432|
+|Naveen Gouda     |1460|
+
 
 ![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
